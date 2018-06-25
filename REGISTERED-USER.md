@@ -1,6 +1,6 @@
 # FUNCTIONALITIES OF A REGISTERED USER
 
-1.Login with Facebook or login with registered email
+1. Login with Facebook or login with registered email
 
 2. While logged in as alice, use the application to manage your contact information, manage your groups as an admin and view group expenses as a member
 
