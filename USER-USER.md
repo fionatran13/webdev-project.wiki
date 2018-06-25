@@ -1,6 +1,6 @@
 # Test a user related to another user
 
-__ GROUP ADMIN add/remove a REGISTERED USER into a group: 
+__ GROUP ADMIN add a REGISTERED USER into a group: 
 
 1. Login as registered user
 2. Create a group if you don't have any group
